@@ -19,7 +19,7 @@ public class Main extends JFrame {
 
     public void init() {
         setTitle("Java 2D Game");
-        setSize(1280, 720);
+        setSize(960, 540);
         setLocationRelativeTo(null);
         setResizable(false);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);

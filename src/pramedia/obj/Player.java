@@ -1,6 +1,8 @@
 package pramedia.obj;
 
+import java.awt.Graphics2D;
 import java.awt.Image;
+import java.awt.geom.AffineTransform;
 import javax.swing.ImageIcon;
 
 /**
@@ -29,4 +31,22 @@ public class Player {
         }
         this.angle = angle;
     }
+    
+    public void draw(Graphics2D g2){
+        AffineTransform oldTransform = g2.getTransform();
+        g2.setTransform(oldTransform);
+    }
+
+    public double getX() {
+        return x;
+    }
+
+    public double getY() {
+        return y;
+    }
+
+    public float getAngle() {
+        return angle;
+    }
+    
 }
